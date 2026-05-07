@@ -1,0 +1,9 @@
+{
+  "name": "learnworlds-proxy",
+  "version": "1.0.0",
+  "description": "LearnWorlds API proxy for BrightLocal Academy course checker",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
